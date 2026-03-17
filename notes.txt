@@ -3,3 +3,5 @@ My Study Plan
 2. Revise GitHub
 3. Practise commands
 4. Complete tutorial
+5. Watch Git demo
+6. Practise branching
