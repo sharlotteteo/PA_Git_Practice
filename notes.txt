@@ -5,3 +5,5 @@ My Study Plan
 4. Complete tutorial
 5. Watch Git demo
 6. Practise branching
+7. Learn merge
+8. Learn pull
